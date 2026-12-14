@@ -1,14 +1,16 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "yandex-captcha-solver"
+name = "bypass-yandex-captcha"
 version = "2.1.0"
 description = "Async and sync solver for Yandex SmartCaptcha invisible mode, with automatic sitekey discovery"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "factorydeath" }]
 keywords = [
     "yandex",
     "smartcaptcha",
@@ -22,7 +24,6 @@ classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Framework :: AsyncIO",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",
@@ -34,6 +35,12 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = ["aiohttp>=3.9"]
+
+[project.urls]
+Homepage = "https://github.com/factorydeath/BypassYandexCaptcha"
+Repository = "https://github.com/factorydeath/BypassYandexCaptcha"
+Issues = "https://github.com/factorydeath/BypassYandexCaptcha/issues"
+Changelog = "https://github.com/factorydeath/BypassYandexCaptcha/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
 dev = [

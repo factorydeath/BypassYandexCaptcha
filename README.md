@@ -1,5 +1,11 @@
 # yandexcaptcha
 
+[![ci](https://github.com/factorydeath/BypassYandexCaptcha/actions/workflows/ci.yml/badge.svg)](https://github.com/factorydeath/BypassYandexCaptcha/actions/workflows/ci.yml)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![code style: ruff](https://img.shields.io/badge/code%20style-ruff-261230)](https://github.com/astral-sh/ruff)
+[![typed: mypy](https://img.shields.io/badge/typed-mypy-blue)](https://mypy-lang.org/)
+
 Solver for **Yandex SmartCaptcha in invisible mode** — the background check that
 runs without showing a checkbox or an image. It returns the `spravka` token the
 widget normally hands to `onSuccess`, i.e. exactly the value a site backend
@@ -19,11 +25,31 @@ $ yandexcaptcha solve https://cafe-fishka.ru/
 dD0xNzk0NjUxOTE5O2k9MTc4LjIxNC4xMTcuNDtEPUUwMTZBOTEyNThDMkRGQURE…
 ```
 
+## Contents
+
+- [Install](#install)
+- [30 seconds](#30-seconds)
+- [Recipes](#recipes)
+- [CLI reference](#cli-reference)
+- [Configuration](#configuration)
+- [API](#api)
+- [How it works](#how-it-works)
+- [Limits and troubleshooting](#limits-and-troubleshooting)
+- [Verified end-to-end](#verified-end-to-end)
+- [Development](#development)
+- [Layout](#layout)
+
 ## Install
 
 ```bash
 python -m venv venv && . venv/bin/activate
-pip install -e .            # or: pip install yandex-captcha-solver
+pip install -e .            # install from a local checkout
+```
+
+Or straight from GitHub:
+
+```bash
+pip install "git+https://github.com/factorydeath/BypassYandexCaptcha.git"
 ```
 
 Python 3.10+, `aiohttp>=3.9`.

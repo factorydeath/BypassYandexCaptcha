@@ -18,6 +18,8 @@ Proxies of every common dialect, plus support for the second PGreed build.
 
 ### Changed
 
+- Distribution renamed to `bypass-yandex-captcha`; the `yandex-captcha-solver`
+  name on PyPI belongs to an unrelated project.
 - `proxy=` accepts a URL, a `host:port:user:pass` entry, a file path, a list of any of those, or a `ProxyPool` everywhere a proxy is taken (`YandexCaptchaSolver`, `solve()`, `discover()`, `solve_many()`, CLI, `verify`).
 - `solve_many()` spreads a batch over the pool and retries a job through the next entry when the transport fails; with a pool each job gets its own session, since a SOCKS tunnel lives on the connector.
 - `verify --proxy …` mints and redeems through the same egress address (the token is IP-bound).
