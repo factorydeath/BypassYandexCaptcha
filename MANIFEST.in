@@ -1,0 +1,7 @@
+include README.md
+include PROTOCOL.md
+include LICENSE
+include CHANGELOG.md
+include pyproject.toml
+recursive-include yandexcaptcha py.typed
+recursive-exclude * __pycache__
